@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RP Certificate Validator</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#d9d9d9;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.container{
+    width:430px;
+    text-align:center;
+}
+
+h1{
+    font-size:24px;
+    font-weight:300;
+    color:#555;
+    margin-bottom:20px;
+}
+
+h1 span{
+    color:#555;
+    font-weight:600;
+}
+
+.search-box{
+    position:relative;
+    display:flex;
+    align-items:center;
+    width:100%;
+    height:58px;
+    background:#fff;
+    border-radius:4px;
+    box-shadow:0 1px 5px rgba(0,0,0,.15);
+    padding-left:75px;
+}
+
+.logo{
+    position:absolute;
+    left:-8px;
+    top:50%;
+    transform:translateY(-50%);
+    width:78px;
+    height:78px;
+    background:#fff;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    box-shadow:0 2px 6px rgba(0,0,0,.12);
+}
+
+.logooo{
+    width:60px;
+}
+
+input{
+    flex:1;
+    border:none;
+    outline:none;
+    font-size:18px;
+    padding:0 15px;
+}
+
+button{
+    width:55px;
+    height:58px;
+    border:none;
+    background:#fff;
+    font-size:34px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#f5f5f5;
+}
+
+.info{
+    margin-top:22px;
+    font-size:18px;
+}
+
+.footer{
+    margin-top:18px;
+    font-size:15px;
+    line-height:25px;
+}
+
+.footer a{
+    color:#0066cc;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+#error{
+    color:red;
+    margin-top:15px;
+    display:none;
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+<h1><span>RP</span> Certificate Validator</h1>
+
+<form id="validatorForm">
+
+<div class="search-box">
+
+<div class="logo">
+<img src="logooo.png" class="logooo">
+</div>
+
+<input
+type="text"
+id="certificate"
+placeholder="Certificate ID"
+required>
+
+<button type="submit">&#10140;</button>
+
+</div>
+
+</form>
+
+<p id="error">Certificate ID not found.</p>
+
+<div class="info">
+Enter your Certificate ID for verification
+</div>
+
+<div class="footer">
+Copyright &copy; 2017-2025
+<a href="#">Rwanda Polytechnic</a><br>
+All rights reserved
+</div>
+
+</div>
+
+<script>
+
+document.getElementById("validatorForm").addEventListener("submit",function(e){
+
+e.preventDefault();
+
+var id=document.getElementById("certificate").value.trim();
+
+if(id==="12778"){
+
+window.location.href="DDDDDDDDD2.html";
+
+}else{
+
+document.getElementById("error").style.display="block";
+
+}
+
+});
+
+</script>
+
+</body>
+</html>
